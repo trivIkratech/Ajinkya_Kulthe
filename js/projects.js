@@ -74,152 +74,231 @@ const PROJECTS = [
   },
 
   {
-    id: 'saas-dashboard',
-    title: 'SaaS Analytics Dashboard',
-    category: 'SaaS & Dashboard Design',
-    description: 'A data-rich analytics dashboard designed to help SaaS businesses monitor key metrics, track user engagement, and make data-driven decisions.',
-    year: '2024',
-    thumbnail: 'assets/projects/saas-dashboard-thumb.svg',
-    heroImage: 'assets/projects/saas-dashboard-hero.svg',
-    url: 'projects/saas-dashboard.html',
+    id: 'team-management',
+    title: 'Team Management System',
+    category: 'Internal Business Management System',
+    description: 'A centralized role-based internal operations platform for Trivikra Tech Pvt. Ltd., unifying attendance tracking, task management, and team monitoring for Founders, Managers, and Employees.',
+    year: '2025',
+    thumbnail: 'assets/projects/Team-mangement.png',
+    heroImage: 'assets/projects/Team-mangement.png',
+    mockupUrl: 'team.trivikratech.com/dashboard',
+    url: 'projects/team-management.html',
     featured: true,
-    color: '#1a1a2e',
+    color: '#213C72',
     overview: {
-      background: 'SaaS companies need clear, actionable insights from their data to drive growth, retain users, and optimize their products.',
-      requirements: 'Design a comprehensive yet intuitive analytics dashboard that presents complex data in digestible formats for decision-makers.',
-      timeline: '10 Weeks',
-      role: 'UI/UX Designer',
-      team: '1 Designer, 3 Developers',
-      tools: 'Figma, FigJam, Adobe Illustrator'
+      background: 'Trivikra Tech Pvt. Ltd. needed a centralized platform to simplify internal operations—attendance, task allocation, work progress monitoring, and team coordination.',
+      requirements: 'Create a structured, role-based web application (v1.0.0) that makes everyday operations easier for founders, managers, and employees.',
+      timeline: 'Version 1.0.0',
+      role: 'UI/UX & Product Design',
+      team: 'Trivikra Tech Pvt. Ltd.',
+      tools: 'Figma, FigJam, HTML, CSS, Bootstrap, JavaScript, PHP, MySQL'
     },
     problemStatement: {
       userProblems: [
-        'Information overload from multiple data sources and metrics',
-        'Difficulty identifying actionable insights from raw data',
-        'Time-consuming manual report generation'
+        'Maintaining employee attendance records manually',
+        'Assigning and tracking daily tasks across disconnected tools',
+        'Reducing dependency on scattered communication and manual tracking'
       ],
       businessChallenges: [
-        'Slow decision-making due to inaccessible data',
-        'Inability to identify churn risks early',
-        'Lack of customizable reporting for different stakeholders'
+        'Monitoring employee work progress across growing teams',
+        'Managing responsibilities across Founder, Manager, and Employee roles',
+        'Providing founders with clear operational visibility without complicating workflows'
       ]
     },
     goals: [
-      'Design an intuitive dashboard that surfaces critical metrics at a glance',
-      'Create customizable views for different user roles and stakeholders',
-      'Build an automated reporting system with scheduling capabilities',
-      'Enable data exploration through interactive charts and drill-down features'
+      'Centralized Management – Bring team activities into one platform',
+      'Attendance Tracking – Simplify employee attendance management',
+      'Task Management – Organize work assignments and completion status',
+      'Role-Based Access – Provide tailored views for Founder, Manager, and Employee',
+      'Team Monitoring & Operational Efficiency – Improve visibility and reduce manual coordination'
     ],
     research: {
       persona: {
-        name: 'Priya Sharma',
-        age: '34',
-        role: 'Product Manager at a SaaS Startup',
-        goals: 'Monitor product health, track user engagement, present data to stakeholders',
-        frustrations: 'Switching between tools, creating manual reports, finding relevant metrics'
+        name: 'Founder / Manager / Employee',
+        age: 'Role-Based',
+        role: 'Trivikra Tech Internal Team',
+        goals: 'Understand responsibilities clearly, take action efficiently, and maintain operational visibility',
+        frustrations: 'Scattered communication, manual attendance records, and lack of centralized task tracking'
       },
       insights: [
-        'Product managers check dashboards an average of 5–8 times daily',
-        'Most users want a quick overview first, then the ability to explore details',
-        'Role-based views significantly reduce cognitive load'
+        'Different roles require focused workspaces rather than exposing every function to everyone',
+        'Frequent daily actions like attendance and task updates must require minimal steps',
+        'Supporting both Password and 4-digit PIN login streamlines daily access for internal staff'
       ]
     },
     challenges: [
       {
-        challenge: 'Presenting dense data without overwhelming users',
-        solution: 'Implemented a layered information architecture with summary cards, expandable sections, and detail views'
+        challenge: 'Serving three distinct organizational roles without cluttering the UI',
+        solution: 'Designed dedicated Founder, Manager, and Employee dashboards governed by role-based access'
       },
       {
-        challenge: 'Supporting both quick checks and deep data exploration',
-        solution: 'Designed a progressive disclosure pattern: overview → trends → detailed drill-downs'
+        challenge: 'Making daily check-ins and task updates fast and frictionless',
+        solution: 'Simplified workflows with clear status indicators, readable tables, and PIN/Password authentication'
       }
     ],
     learnings: [
-      'Data visualization is most effective when it tells a story, not just shows numbers',
-      'Consistent chart styles and color semantics reduce learning curves',
-      'Real-time data indicators must clearly show data freshness and loading states'
+      'Designing internal business tools starts with understanding how people actually work',
+      'A successful management platform helps users understand responsibilities and act efficiently',
+      'Consistent reusable components and predictable navigation maintain usability across modules'
     ]
   },
 
   {
-    id: 'ecommerce-design',
-    title: 'E-Commerce Platform Redesign',
-    category: 'E-commerce Website',
-    description: 'A complete redesign of an e-commerce platform focused on improving conversion rates, user experience, and mobile shopping experiences.',
-    year: '2023',
-    thumbnail: 'assets/projects/ecommerce-thumb.svg',
-    heroImage: 'assets/projects/ecommerce-hero.svg',
-    url: 'projects/ecommerce-design.html',
+    id: 'studio-arche',
+    title: 'Studio Arché – Architecture & Interiors',
+    category: 'Architecture & Business Website',
+    description: 'An editorial architecture and interior design studio website crafted to showcase residential and spatial projects with refined serif typography, warm minimalism, and clear project inquiry pathways.',
+    year: '2025',
+    thumbnail: 'assets/projects/arche-hero.png',
+    heroImage: 'assets/projects/arche-hero.png',
+    mockupUrl: 'arche-website-omega.vercel.app',
+    liveUrl: 'https://arche-website-omega.vercel.app/',
+    url: 'projects/studio-arche.html',
     featured: false,
-    color: '#2d3436',
+    color: '#2A2927',
     overview: {
-      background: 'The existing e-commerce platform suffered from low conversion rates and poor mobile experience, leading to high cart abandonment.',
-      requirements: 'Redesign the entire shopping experience from product discovery to checkout, with a mobile-first approach.',
-      timeline: '14 Weeks',
-      role: 'Lead UI/UX Designer',
-      team: '2 Designers, 4 Developers',
-      tools: 'Figma, Adobe Photoshop, Adobe XD'
+      background: 'Studio Arché is an architecture and interior design practice focused on creating thoughtful architectural spaces and timeless interiors that balance aesthetics, functionality, and everyday living.',
+      requirements: 'Design a refined, editorial web presence that showcases architectural work, communicates studio philosophy and process, and converts visitors into project inquiries via direct CTAs and WhatsApp.',
+      timeline: '6 Weeks',
+      role: 'UI/UX & Web Designer',
+      team: 'End-to-End Design & Implementation',
+      tools: 'Figma, FigJam, Web Design'
     },
     problemStatement: {
       userProblems: [
-        'Complex and lengthy checkout process causing abandonment',
-        'Poor product filtering and search functionality',
-        'Inconsistent experience between mobile and desktop'
+        'Prospective residential and commercial clients struggle to gauge a studio\'s design sensibility from generic templates',
+        'Unclear project process and service scope before reaching out for a consultation',
+        'Friction in starting a quick conversation on desktop or mobile'
       ],
       businessChallenges: [
-        'Below-industry-average conversion rates',
-        'High cart abandonment rate',
-        'Poor mobile engagement metrics despite growing mobile traffic'
+        'Standing out in a visual-first architecture and interior design market',
+        'Balancing high-resolution architectural photography with fast, readable layouts',
+        'Driving qualified project inquiries through clear conversion pathways'
       ]
     },
     goals: [
-      'Simplify the checkout process to reduce abandonment',
-      'Improve product discovery through better search and filtering',
-      'Create a seamless mobile-first shopping experience',
-      'Establish a consistent design system for scalability'
+      'Craft an editorial first impression pairing expressive serif headings with dark architectural imagery',
+      'Structure clear navigation across Home, About, Services, Projects, Process, and Contact',
+      'Provide dual conversion paths: Explore Our Projects and Let\'s Discuss Your Project / Start a Project',
+      'Deliver a responsive experience across desktop and mobile viewports'
     ],
     research: {
       persona: {
-        name: 'Sneha Patel',
-        age: '28',
-        role: 'Online Shopper & Working Professional',
-        goals: 'Find products quickly, compare options easily, checkout seamlessly on mobile',
-        frustrations: 'Too many steps to checkout, poor product images, slow page loads'
+        name: 'Ananya Kulkarni',
+        age: '37',
+        role: 'Homeowner & Commercial Space Client',
+        goals: 'Evaluate architectural portfolio quality, understand design process, and book an initial consultation effortlessly',
+        frustrations: 'Cluttered agency sites, slow galleries, and hidden contact options'
       },
       insights: [
-        'Over 65% of traffic comes from mobile devices',
-        'Users abandon carts most frequently at the payment step',
-        'Product comparison is a key unmet need in the existing experience'
+        'Architecture clients form an immediate trust impression from hero photography and typography',
+        'Clear visibility of the studio\'s design process reduces hesitation before submitting an inquiry',
+        'Direct WhatsApp and "Start a Project" CTAs lower friction for mobile visitors'
       ]
     },
     challenges: [
       {
-        challenge: 'Balancing rich product information with clean, scannable layouts',
-        solution: 'Designed progressive product detail pages with expandable sections and quick-view cards'
+        challenge: 'Maintaining text legibility over full-bleed architectural photography',
+        solution: 'Applied a balanced dark gradient overlay with high-contrast ivory typography and subtle bordered pills'
       },
       {
-        challenge: 'Reducing checkout friction while maintaining security trust signals',
-        solution: 'Implemented a streamlined 3-step checkout with progress indicators and trust badges'
+        challenge: 'Transitioning smoothly from a transparent hero header to a readable sticky bar',
+        solution: 'Designed an adaptive navigation bar that shifts from transparent dark-overlay mode to a crisp light surface on scroll'
       }
     ],
     learnings: [
-      'Mobile-first design often reveals unnecessary complexity in existing flows',
-      'Trust signals and social proof near CTAs significantly impact conversion',
-      'Performance perception is as important as actual load times'
+      'Restrained editorial typography lets architectural photography take center stage',
+      'Consistent micro-copy and clear CTA hierarchy guide visitors naturally toward project inquiries',
+      'Responsive scaling of display serif headings is essential for mobile readability'
+    ]
+  },
+
+  {
+    id: 'kulthe-suvarnkar',
+    title: 'Kulthe Suvarnkar – Jewellery E-Commerce',
+    category: 'E-commerce & Luxury Brand Website',
+    description: 'An editorial e-commerce website for Beed\'s trusted jewellers since 1975, showcasing 22K BIS hallmark gold, 925 sterling silver, and imitation collections with Quick View, Shopping Bag, Checkout, and Custom Order flows.',
+    year: '2026',
+    thumbnail: 'assets/projects/kulthe-hero.png',
+    heroImage: 'assets/projects/kulthe-hero.png',
+    mockupUrl: 'kulthesurarnkar.vercel.app',
+    liveUrl: 'https://kulthesurarnkar.vercel.app/',
+    url: 'projects/kulthe-suvarnkar.html',
+    featured: false,
+    color: '#8C6D1F',
+    overview: {
+      background: 'Kulthe Suvarnkar Jewellers has served 25,000+ families across Beed and Maharashtra since 1975. They needed a luxury digital storefront that reflects their 50-year heritage while enabling online browsing, custom orders, and seamless shopping bag checkout.',
+      requirements: 'Design an editorial jewellery e-commerce experience featuring curated collections (Gold, Silver, Imitation), Quick View, Shopping Bag, Checkout, Custom Order requests, and direct WhatsApp consultation.',
+      timeline: '8 Weeks',
+      role: 'UI/UX & Web Designer',
+      team: 'End-to-End Design & Implementation',
+      tools: 'Figma, FigJam, HTML, CSS, JavaScript'
+    },
+    problemStatement: {
+      userProblems: [
+        'Shoppers want to browse 22K/18K gold, silver, and imitation jewellery online before visiting the store',
+        'Custom bridal and traditional jewellery orders often require back-and-forth inquiries without structured guidance',
+        'Local jewellery sites often look cluttered and lack trust indicators like BIS hallmark certification'
+      ],
+      businessChallenges: [
+        'Translating 50 years of offline family trust (since 1975) into a refined online brand presence',
+        'Supporting both direct e-commerce checkout and personalized custom jewellery inquiries',
+        'Presenting delicate jewellery photography with crisp typography and fast mobile browsing'
+      ]
+    },
+    goals: [
+      'Establish immediate heritage trust with BIS hallmark messaging and "Since 1975" positioning',
+      'Organize curated collections clearly across Gold, 925 Sterling Silver, and Designer Imitation',
+      'Streamline product discovery with Search, Wishlist, Quick View, Shopping Bag, and Checkout',
+      'Provide dedicated Custom Order and WhatsApp CTAs for bespoke jewellery inquiries'
+    ],
+    research: {
+      persona: {
+        name: 'Pallavi Deshmukh',
+        age: '32',
+        role: 'Bridal & Festive Jewellery Shopper',
+        goals: 'Explore authentic 22K hallmark gold designs online, shortlist favorites, and place custom or direct orders',
+        frustrations: 'Low-trust local websites, unclear purity details, and complicated inquiry forms'
+      },
+      insights: [
+        'Highlighting BIS Hallmark certification and heritage ("Since 1975") builds instant buyer confidence',
+        'Dual CTAs ("Explore Collection" + "Custom Order") serve both ready-to-buy and bespoke shoppers',
+        'Quick View and persistent Shopping Bag reduce friction during collection browsing'
+      ]
+    },
+    challenges: [
+      {
+        challenge: 'Balancing luxury editorial aesthetics with practical e-commerce utility',
+        solution: 'Paired warm silk-cream tones and editorial serif typography with clean utility icons (Search, Wishlist, Bag)'
+      },
+      {
+        challenge: 'Supporting bespoke jewellery orders alongside standard catalog shopping',
+        solution: 'Integrated dedicated "Custom Order" entry points in the nav, hero, and floating action button'
+      }
+    ],
+    learnings: [
+      'Heritage jewellery brands thrive on warmth, restraint, and high-resolution product storytelling',
+      'Clear trust signals (BIS Hallmark, family count, reviews) are essential for high-consideration purchases',
+      'Mobile shoppers benefit from immediate access to both collection browsing and WhatsApp support'
     ]
   },
 
   {
     id: 'mobile-app',
-    title: 'HealthTrack Mobile Application',
-    category: 'Mobile Application Design',
-    description: 'A health and wellness mobile application designed to help users track daily activities, nutrition, and wellness goals with personalized insights.',
-    year: '2023',
-    thumbnail: 'assets/projects/mobile-app-thumb.svg',
-    heroImage: 'assets/projects/mobile-app-hero.svg',
+    title: 'VitalSync – Daily Health & Wellness App',
+    category: 'Mobile App Design · Health & Wellness',
+    description: 'A calm, 12-screen health and wellness mobile application connecting daily activity, heart rate, sleep patterns, hydration, and nutrition in one intuitive experience.',
+    year: '2025',
+    thumbnail: 'assets/projects/03 · Home Dashboard.png',
+    heroImage: 'assets/projects/03 · Home Dashboard.png',
+    mobileScreens: [
+      'assets/projects/01 · Splash & Onboarding.png',
+      'assets/projects/03 · Home Dashboard.png',
+      'assets/projects/09 · Health Insights & Reports.png'
+    ],
     url: 'projects/mobile-app.html',
     featured: false,
-    color: '#00b894',
+    color: '#123C35',
     overview: {
       background: 'Health-conscious users need a unified platform to track multiple aspects of their wellness journey without switching between multiple apps.',
       requirements: 'Design a comprehensive yet simple mobile application that tracks activity, nutrition, sleep, and provides personalized health insights.',
@@ -278,138 +357,72 @@ const PROJECTS = [
   },
 
   {
-    id: 'business-website',
-    title: 'TechVista Corporate Website',
-    category: 'Business Website',
-    description: 'A modern corporate website designed to establish brand authority, showcase services, and generate qualified leads for a technology consultancy.',
-    year: '2023',
-    thumbnail: 'assets/projects/business-website-thumb.svg',
-    heroImage: 'assets/projects/business-website-hero.svg',
-    url: 'projects/business-website.html',
+    id: 'advinia-tech',
+    title: 'AdviniaTech – Life Sciences & GxP Consulting',
+    category: 'Live Client Project · B2B Corporate Website',
+    description: 'A live B2B corporate website for a Pune-based Life Sciences GxP validation, CSV/CSA compliance, IT services, and global staffing consultancy with multi-slide compliance hero and consultation workflows.',
+    year: '2026',
+    thumbnail: 'assets/projects/advinia-hero.png',
+    heroImage: 'assets/projects/advinia-hero.png',
+    mockupUrl: 'www.adviniatech.com',
+    liveUrl: 'https://www.adviniatech.com/',
+    url: 'projects/advinia-tech.html',
     featured: false,
-    color: '#6c5ce7',
+    color: '#F26522',
     overview: {
-      background: 'The technology consultancy needed a professional web presence that communicates expertise, builds trust, and converts visitors into qualified leads.',
-      requirements: 'Design a corporate website that balances professional credibility with modern design aesthetics and clear conversion pathways.',
-      timeline: '8 Weeks',
-      role: 'UI/UX Designer',
-      team: '1 Designer, 2 Developers',
-      tools: 'Figma, Adobe Photoshop'
+      background: 'AdviniaTech (IT Business Consulting and Services LLP, Pune) provides specialized Life Sciences GxP validation, Computer System Validation (CSV), Computer Software Assurance (CSA), IT services, and global staffing.',
+      requirements: 'Design an authoritative, conversion-focused live corporate website that clearly explains complex FDA 21 CFR Part 11, EU Annex 11, and GAMP 5 compliance offerings while driving consultation and quote requests.',
+      timeline: 'Live Client Project',
+      role: 'UI/UX & Web Designer',
+      team: 'Client & Development Team',
+      tools: 'Figma, FigJam, HTML, CSS, JavaScript'
     },
     problemStatement: {
       userProblems: [
-        'Difficulty understanding service offerings and differentiators',
-        'Lack of trust signals and social proof',
-        'No clear path to get in touch or request a consultation'
+        'Pharma and life sciences decision-makers need to quickly verify regulatory expertise (FDA, EU Annex 11, GAMP 5)',
+        'Complex technical compliance services (CSV, CSA, GxP Audits) can feel overwhelming without structured categorization',
+        'Visitors need immediate pathways to request a consultation or get a quote'
       ],
       businessChallenges: [
-        'Low quality lead generation from the website',
-        'High bounce rate on service pages',
-        'Poor brand perception compared to competitors'
+        'Communicating three distinct pillars (Life Sciences & Pharma, IT Services, Global Staffing) clearly from the homepage',
+        'Establishing enterprise credibility for global life sciences clients',
+        'Converting technical visitors into qualified consultation leads'
       ]
     },
     goals: [
-      'Create a professional brand experience that communicates expertise',
-      'Design clear service presentation pages with strong value propositions',
-      'Implement strategic conversion pathways throughout the user journey',
-      'Build a scalable design system for future content growth'
+      'Highlight core regulatory domains (CSV, CSA, GxP Assessments) immediately in a 3-slide interactive hero',
+      'Organize Services cleanly into Life Sciences & Pharma, IT Services, and Global Staffing',
+      'Surface the Delivery Process and Core Service Offerings to build buyer confidence',
+      'Provide frictionless conversion paths via Get a Quote, Request Consultation, and WhatsApp'
     ],
     research: {
       persona: {
-        name: 'Vikram Singh',
-        age: '45',
-        role: 'CTO at a Mid-Size Enterprise',
-        goals: 'Find a reliable technology partner, understand capabilities quickly, evaluate through case studies',
-        frustrations: 'Generic corporate websites, hidden pricing, unclear service scope'
+        name: 'Dr. Siddharth Rao',
+        age: '44',
+        role: 'QA & Regulatory Compliance Head (Pharma)',
+        goals: 'Find a GAMP 5 & FDA 21 CFR Part 11 compliant validation partner and schedule an audit consultation',
+        frustrations: 'Vague IT websites lacking regulatory specificity and slow inquiry processes'
       },
       insights: [
-        'Decision-makers spend an average of 2–3 minutes evaluating a consultancy website',
-        'Case studies and testimonials are the most influential trust-building content',
-        'Mobile browsing accounts for initial discovery, while detailed evaluation happens on desktop'
+        'Regulatory buyers look for exact compliance standards (FDA 21 CFR Part 11, EU Annex 11, GMP/GLP/GCP) within seconds',
+        'Grouping offerings into 3 clear service pillars prevents navigation overload',
+        'Persistent Get a Quote and WhatsApp/Chat triggers accelerate B2B lead capture'
       ]
     },
     challenges: [
       {
-        challenge: 'Communicating complex technical services to non-technical decision-makers',
-        solution: 'Used outcome-focused messaging and visual metaphors instead of technical jargon'
+        challenge: 'Presenting dense regulatory terminology without overwhelming visitors',
+        solution: 'Used a focused 3-slide hero carousel, concise service cards, and a step-by-step Delivery Process section'
       },
       {
-        challenge: 'Balancing information density with clean, premium aesthetics',
-        solution: 'Implemented content sectioning with clear visual hierarchy and strategic whitespace'
+        challenge: 'Maintaining high readability over dark laboratory and tech imagery',
+        solution: 'Applied a warm-amber & deep-navy gradient overlay with crisp white typography and glassmorphic action buttons'
       }
     ],
     learnings: [
-      'Corporate websites must lead with outcomes and benefits, not features and technology',
-      'Strategic placement of CTAs based on content engagement drives qualified leads',
-      'Performance and load speed directly impact credibility perception'
-    ]
-  },
-
-  {
-    id: 'product-design',
-    title: 'TaskFlow Productivity Suite',
-    category: 'Product Design',
-    description: 'An end-to-end productivity suite designed to help teams manage projects, collaborate in real-time, and track progress through intuitive interfaces.',
-    year: '2022',
-    thumbnail: 'assets/projects/product-design-thumb.svg',
-    heroImage: 'assets/projects/product-design-hero.svg',
-    url: 'projects/product-design.html',
-    featured: false,
-    color: '#fd79a8',
-    overview: {
-      background: 'Remote and hybrid teams need better tools for collaboration, project tracking, and communication that work seamlessly across devices.',
-      requirements: 'Design a comprehensive productivity suite that combines task management, team collaboration, and progress tracking in a unified interface.',
-      timeline: '20 Weeks',
-      role: 'Lead Product Designer',
-      team: '2 Designers, 5 Developers, 1 PM',
-      tools: 'Figma, FigJam, Balsamiq, Adobe Illustrator'
-    },
-    problemStatement: {
-      userProblems: [
-        'Context switching between multiple productivity tools',
-        'Difficulty maintaining visibility across team projects',
-        'Inconsistent communication channels leading to missed updates'
-      ],
-      businessChallenges: [
-        'Tool fatigue leading to low adoption rates',
-        'Difficulty demonstrating ROI of productivity tools',
-        'Competition from established players in the market'
-      ]
-    },
-    goals: [
-      'Create a unified workspace that reduces tool switching',
-      'Design intuitive project views that work for different team structures',
-      'Build real-time collaboration features that feel natural and unobtrusive',
-      'Ensure the product is learnable within the first session'
-    ],
-    research: {
-      persona: {
-        name: 'Meera Joshi',
-        age: '36',
-        role: 'Engineering Manager at a Tech Company',
-        goals: 'Keep team aligned, track project health at a glance, reduce status update meetings',
-        frustrations: 'Too many tools, information silos, manual status reporting'
-      },
-      insights: [
-        'Teams using 5+ productivity tools report significantly lower satisfaction than those using 2–3',
-        'Customizable views (Kanban, List, Timeline) are expected but rarely all used by one person',
-        'Quick capture and keyboard shortcuts are top-requested power-user features'
-      ]
-    },
-    challenges: [
-      {
-        challenge: 'Designing a flexible system that serves diverse team workflows',
-        solution: 'Created a modular interface with customizable views, templates, and workspace configurations'
-      },
-      {
-        challenge: 'Making real-time collaboration feel seamless without visual clutter',
-        solution: 'Implemented subtle presence indicators and non-intrusive change notifications'
-      }
-    ],
-    learnings: [
-      'Productivity tools succeed when they adapt to existing workflows, not the other way around',
-      'Default configurations matter enormously — most users never customize their setup',
-      'Keyboard shortcuts and quick actions are essential for power-user retention'
+      'B2B life sciences websites win trust through domain-specific terminology and visual clarity',
+      'Dual CTAs (Explore Compliance Services + Request Consultation) serve both researchers and ready buyers',
+      'Mobile responsiveness on hero carousels requires concise headlines and generous button touch targets'
     ]
   }
 ];
@@ -417,12 +430,12 @@ const PROJECTS = [
 
 /* ----- Configuration ----- */
 const CONFIG = {
-  whatsappNumber: '919XXXXXXXXX', // Replace with actual number
-  whatsappMessage: 'Hi Ajinkya, I visited your portfolio and would like to discuss a potential project or opportunity.',
+  whatsappNumber: '918329200778',
+  whatsappMessage: 'Hi Ajinkya, I reviewed your UI/UX portfolio and would like to connect regarding a job opportunity.',
   resumePath: 'assets/Ajinkya-Kulthe-Resume.pdf',
-  email: 'ajinkya.kulthe@email.com', // Replace with actual email
-  linkedin: 'https://www.linkedin.com/in/ajinkya-kulthe/', // Replace with actual URL
-  behance: 'https://www.behance.net/ajinkyakulthe', // Replace with actual URL
+  email: 'ajinkyakulthe1001@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/ajinkya-kulthe-610194259',
+  behance: 'https://www.behance.net/ajinkyakulthe',
   siteTitle: 'Ajinkya Kulthe – Senior UI/UX & Product Designer'
 };
 
@@ -474,8 +487,23 @@ function renderProjectCards(containerId) {
     const isEven = index % 2 === 0;
     const isFeatured = index < 2;
 
-    const mediaHtml = project.mockupUrl
-      ? `<div class="browser-mockup">
+    let mediaHtml = `<img src="${project.thumbnail}" alt="${project.title} – ${project.category}" loading="${index < 2 ? 'eager' : 'lazy'}">`;
+
+    if (project.mobileScreens && project.mobileScreens.length >= 3) {
+      mediaHtml = `
+        <div class="mobile-trio-stage">
+          <div class="mobile-trio-item">
+            <img src="${project.mobileScreens[0]}" alt="${project.title} Screen 1" loading="lazy">
+          </div>
+          <div class="mobile-trio-item center">
+            <img src="${project.mobileScreens[1]}" alt="${project.title} Screen 2" loading="lazy">
+          </div>
+          <div class="mobile-trio-item">
+            <img src="${project.mobileScreens[2]}" alt="${project.title} Screen 3" loading="lazy">
+          </div>
+        </div>`;
+    } else if (project.mockupUrl) {
+      mediaHtml = `<div class="browser-mockup">
            <div class="browser-mockup-bar">
              <div class="browser-dots"><span></span><span></span><span></span></div>
              <div class="browser-url">${project.mockupUrl}</div>
@@ -483,8 +511,8 @@ function renderProjectCards(containerId) {
            <div class="browser-mockup-screen">
              <img src="${project.thumbnail}" alt="${project.title} – ${project.category}" loading="${index < 2 ? 'eager' : 'lazy'}">
            </div>
-         </div>`
-      : `<img src="${project.thumbnail}" alt="${project.title} – ${project.category}" loading="${index < 2 ? 'eager' : 'lazy'}">`;
+         </div>`;
+    }
 
     if (isFeatured) {
       // Featured: horizontal layout
@@ -520,7 +548,7 @@ function renderProjectCards(containerId) {
         <div class="col-md-6 project-entrance" style="--stagger-index: ${index}">
           <div class="project-card">
             <div class="project-card-image img-hover-zoom">
-              <img src="${project.thumbnail}" alt="${project.title} – ${project.category}" loading="lazy">
+              ${mediaHtml}
               <div class="project-overlay">
                 <a href="${project.url}" class="view-project">
                   <span>View Case Study</span>

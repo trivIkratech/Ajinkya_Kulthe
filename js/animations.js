@@ -224,7 +224,6 @@
     initScrollReveal();
     initStaggerChildren();
     initCounters();
-    initHeroParallax();
     initMagneticEffect();
     initButtonRipple();
     initCustomCursor();

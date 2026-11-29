@@ -240,42 +240,349 @@
       </div>
     </section>
 
-    <!-- 05 UX Strategy -->
+    <!-- 05 UX Strategy & Information Architecture -->
     <section class="case-study-section">
       <div class="container">
-        <span class="case-study-section-label reveal">05 &mdash; UX Strategy</span>
-        <h2 class="case-study-section-title reveal">Information Architecture, Flows &amp; Wireframes</h2>
-        <p class="case-study-text reveal">
-          The workspace architecture organizes projects, tasks, and real-time discussions under a single predictable hierarchy. Modular view switchers (Board, List, and Timeline) allow teams to inspect the same underlying task data in the structure that best fits their ritual, while command-palette quick capture keeps daily workflows fast.
-        </p>
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <span class="case-study-section-label reveal">05 &mdash; UX Strategy</span>
+            <h2 class="case-study-section-title reveal">Information Architecture &amp; User Flows</h2>
+            <p class="case-study-text reveal">
+              The workspace architecture organizes projects, tasks, and real-time discussions under a single predictable hierarchy. Modular view switchers (Board, List, and Timeline) allow teams to inspect the same underlying task data in the structure that best fits their ritual, while command-palette quick capture keeps daily workflows fast.
+            </p>
+          </div>
+        </div>
 
-        <div class="case-study-image-grid reveal">
-          <div class="img-placeholder" style="height:350px;border-radius:12px;">Information Architecture &amp; User Flows - Coming Soon</div>
-          <div class="img-placeholder" style="height:350px;border-radius:12px;">Low-Fidelity Wireframes - Coming Soon</div>
+        <!-- Visual IA Tree Diagram -->
+        <div class="ia-diagram reveal mb-5">
+          <div class="ia-root-wrap">
+            <div class="ia-root-node">
+              TaskFlow Productivity Suite
+              <span>Entry Flow &rarr; 4 Primary Workspace Pillars</span>
+            </div>
+
+            <div class="ia-stem-v"></div>
+
+            <!-- Entry / Onboarding Flow -->
+            <div class="ia-entry-row">
+              <div class="ia-pill-node">01. Workspace Onboarding</div>
+              <span class="ia-entry-arrow">&rarr;</span>
+              <div class="ia-pill-node">02. Team &amp; Project Setup</div>
+              <span class="ia-entry-arrow">&rarr;</span>
+              <div class="ia-pill-node">03. Unified Home Hub</div>
+            </div>
+
+            <div class="ia-stem-v"></div>
+
+            <!-- 4 Primary Workspace Branches -->
+            <div class="ia-branches-grid">
+              <!-- Branch 1: Home & Inbox -->
+              <div class="ia-branch">
+                <div class="ia-parent-card">
+                  <span class="ia-badge">Pillar 01</span>
+                  <h5>Home &amp; Inbox</h5>
+                  <small>Focus &middot; Mentions &middot; Quick Capture</small>
+                </div>
+                <div class="ia-children-list">
+                  <div class="ia-child-node">
+                    <strong>My Tasks &amp; Priorities</strong>
+                    <span>Assigned items, due dates &amp; focus queue</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Activity Inbox</strong>
+                    <span>Real-time @mentions &amp; status updates</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Command Palette (&#8984;K)</strong>
+                    <span>Instant task capture &amp; global jump</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Branch 2: Projects -->
+              <div class="ia-branch">
+                <div class="ia-parent-card">
+                  <span class="ia-badge">Pillar 02</span>
+                  <h5>Projects</h5>
+                  <small>Board &middot; List &middot; Timeline</small>
+                </div>
+                <div class="ia-children-list">
+                  <div class="ia-child-node">
+                    <strong>Kanban Board View</strong>
+                    <span>Drag-and-drop stages &amp; WIP limits</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Structured List View</strong>
+                    <span>Inline edits, filters &amp; custom fields</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Project Timeline</strong>
+                    <span>Milestones, dependencies &amp; sprint dates</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Branch 3: Collaborate -->
+              <div class="ia-branch">
+                <div class="ia-parent-card">
+                  <span class="ia-badge">Pillar 03</span>
+                  <h5>Collaborate</h5>
+                  <small>Presence &middot; Threads &middot; Docs</small>
+                </div>
+                <div class="ia-children-list">
+                  <div class="ia-child-node">
+                    <strong>Contextual Task Drawer</strong>
+                    <span>Subtasks, files &amp; threaded comments</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Live Presence Indicators</strong>
+                    <span>Active viewer avatars &amp; subtle edit cues</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Shared Project Briefs</strong>
+                    <span>Specs, notes &amp; linked decisions</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Branch 4: Analytics -->
+              <div class="ia-branch">
+                <div class="ia-parent-card">
+                  <span class="ia-badge">Pillar 04</span>
+                  <h5>Analytics</h5>
+                  <small>Health &middot; Workload &middot; Templates</small>
+                </div>
+                <div class="ia-children-list">
+                  <div class="ia-child-node">
+                    <strong>Project Health Pulse</strong>
+                    <span>On-track, at-risk &amp; velocity snapshots</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Team Workload Balance</strong>
+                    <span>Capacity overview across active sprints</span>
+                  </div>
+                  <div class="ia-child-node">
+                    <strong>Workspace Templates</strong>
+                    <span>Default workflows, shortcuts &amp; roles</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary User Flow -->
+        <div class="row mb-3">
+          <div class="col-lg-8">
+            <span class="case-study-section-label reveal">Primary User Flow</span>
+            <h3 class="case-study-section-title reveal">End-to-End Workspace Journey</h3>
+          </div>
+        </div>
+
+        <div class="flow-track reveal">
+          <div class="flow-step primary">Launch TaskFlow</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step">Team &amp; Template Setup</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step accent">Unified Home Hub</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step">Quick Capture (&#8984;K) / Create Task</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step">Switch Views (Board / List / Timeline)</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step">Real-Time Comment &amp; Presence</div>
+          <span class="flow-arrow">&rarr;</span>
+          <div class="flow-step">Track Sprint Health &amp; Velocity</div>
         </div>
       </div>
     </section>
 
-    <!-- 06 Visual Design -->
+    <!-- 06 UX Design Process -->
     <section class="case-study-section">
       <div class="container">
-        <span class="case-study-section-label reveal">06 &mdash; Visual Design</span>
-        <h2 class="case-study-section-title reveal">Design Direction &amp; System Foundations</h2>
-        <p class="case-study-text reveal">
-          TaskFlow's visual system emphasizes clarity and calm focus during long work sessions. High-contrast typographic hierarchy pairs with restrained semantic status colors so dense project boards remain scannable, while subtle presence avatars and activity indicators communicate real-time collaboration without overwhelming the canvas.
-        </p>
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <span class="case-study-section-label reveal">06 &mdash; UX Design Process</span>
+            <h2 class="case-study-section-title reveal">5-Stage Design Approach</h2>
+            <p class="case-study-text reveal">
+              The product design process progressed through five structured stages, balancing power-user speed with effortless first-session learnability.
+            </p>
+          </div>
+        </div>
 
-        <div class="case-study-image-grid reveal">
-          <div class="img-placeholder" style="height:350px;border-radius:12px;">Typography, Color System &amp; Component Library - Coming Soon</div>
-          <div class="img-placeholder" style="height:350px;border-radius:12px;">Interactive View States &amp; Micro-interactions - Coming Soon</div>
+        <div class="process-grid reveal">
+          <div class="process-card">
+            <span class="process-step-num">01</span>
+            <h5>Discovery &amp; Workflow Audit</h5>
+            <p>Mapped context-switching pain points across engineering and product teams to define core consolidation goals.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-step-num">02</span>
+            <h5>Information Architecture</h5>
+            <p>Unified projects, multi-view task models, and real-time discussions under a predictable 4-pillar hierarchy.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-step-num">03</span>
+            <h5>Wireframing &amp; Flows</h5>
+            <p>Sketched and tested Board, List, Timeline, and command-palette flows to minimize clicks for daily tasks.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-step-num">04</span>
+            <h5>Visual System &amp; UI</h5>
+            <p>Crafted a calm, high-contrast interface with Inter typography, semantic status colors, and modular components.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-step-num">05</span>
+            <h5>Refinement &amp; Handoff</h5>
+            <p>Polished presence cues, keyboard shortcuts, and default templates across desktop and responsive breakpoints.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 07 Final Designs -->
+    <!-- 07 Visual Design -->
     <section class="case-study-section">
       <div class="container">
-        <span class="case-study-section-label reveal">07 &mdash; Final Designs</span>
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <span class="case-study-section-label reveal">07 &mdash; Visual Design System</span>
+            <h2 class="case-study-section-title reveal">Design Direction &amp; System Foundations</h2>
+            <p class="case-study-text reveal">
+              TaskFlow's visual system emphasizes clarity and calm focus during long work sessions. High-contrast typographic hierarchy pairs with restrained semantic status colors so dense project boards remain scannable, while subtle presence avatars and activity indicators communicate real-time collaboration without overwhelming the canvas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Color Palette -->
+        <h4 class="fw-bold mb-3 reveal">Color Palette</h4>
+        <div class="swatch-grid reveal mb-5">
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #213C72;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Primary Navy</span>
+              <span class="swatch-hex">#213C72</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #FD79A8;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Accent Pink</span>
+              <span class="swatch-hex">#FD79A8</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #F8F9FB; border-bottom: 1px solid #E8EEEA;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Background</span>
+              <span class="swatch-hex">#F8F9FB</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #FFFFFF; border-bottom: 1px solid #E8EEEA;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Surface</span>
+              <span class="swatch-hex">#FFFFFF</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #171717;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Text</span>
+              <span class="swatch-hex">#171717</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #777777;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Secondary</span>
+              <span class="swatch-hex">#777777</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #00B894;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Success</span>
+              <span class="swatch-hex">#00B894</span>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-color" style="background: #E8E8E8; border-bottom: 1px solid #E8EEEA;"></div>
+            <div class="swatch-info">
+              <span class="swatch-name">Border</span>
+              <span class="swatch-hex">#E8E8E8</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography Specimen -->
+        <h4 class="fw-bold mb-3 reveal">Typography</h4>
+        <div class="type-specimen-card reveal mb-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <div class="type-specimen-aa">Aa</div>
+              <h4 class="fw-bold mt-2 mb-1">Inter</h4>
+              <p class="text-secondary small mb-0">
+                A clean, geometric sans-serif typeface selected for crisp task tables, multi-view legibility, and calm long-session reading.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <div class="type-scale-row">
+                <span class="fw-bold" style="font-size: 1.2rem; color: #171717;">Bold</span>
+                <span class="text-secondary small">Workspace &amp; project headings</span>
+              </div>
+              <div class="type-scale-row">
+                <span class="fw-semibold" style="font-size: 1.05rem; color: #171717;">Semibold</span>
+                <span class="text-secondary small">Board columns, card titles &amp; KPIs</span>
+              </div>
+              <div class="type-scale-row">
+                <span class="fw-medium" style="font-size: 0.95rem; color: #171717;">Medium</span>
+                <span class="text-secondary small">Navigation items, tags &amp; buttons</span>
+              </div>
+              <div class="type-scale-row">
+                <span class="fw-normal" style="font-size: 0.9rem; color: #777777;">Regular</span>
+                <span class="text-secondary small">Task descriptions &amp; activity comments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- UI Components & Design Principles -->
+        <div class="row g-4 reveal">
+          <div class="col-lg-6">
+            <div class="info-card h-100">
+              <h4 class="info-card-title mb-3">UI Components</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">Multi-view switcher</span>
+                <span class="skill-tag">Kanban task cards</span>
+                <span class="skill-tag">Command palette (&#8984;K)</span>
+                <span class="skill-tag">Presence avatar stack</span>
+                <span class="skill-tag">Contextual task drawer</span>
+                <span class="skill-tag">Status &amp; priority pills</span>
+                <span class="skill-tag">Timeline Gantt bars</span>
+                <span class="skill-tag">Workload progress meters</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="info-card h-100">
+              <h4 class="info-card-title mb-3">Design Principles</h4>
+              <ul class="case-study-list mb-0">
+                <li>Calm visual density with consistent spacing across Board, List, and Timeline views.</li>
+                <li>Sensible out-of-the-box defaults so teams succeed without heavy configuration.</li>
+                <li>Keyboard-first quick actions paired with clear, discoverable controls.</li>
+                <li>Subtle real-time presence indicators that inform without interrupting focus.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 Final Designs -->
+    <section class="case-study-section">
+      <div class="container">
+        <span class="case-study-section-label reveal">08 &mdash; Final Designs</span>
         <h2 class="case-study-section-title reveal">Unified Workspace Interface</h2>
         <p class="case-study-text reveal">
           The final high-fidelity interface brings together multi-view project boards, contextual task drawers, and live team collaboration across desktop and mobile experiences.
@@ -292,10 +599,10 @@
       </div>
     </section>
 
-    <!-- 08 Challenges & Solutions -->
+    <!-- 09 Challenges & Solutions -->
     <section class="case-study-section">
       <div class="container">
-        <span class="case-study-section-label reveal">08 &mdash; Challenges &amp; Solutions</span>
+        <span class="case-study-section-label reveal">09 &mdash; Challenges &amp; Solutions</span>
         <h2 class="case-study-section-title reveal">Overcoming Key Design Hurdles</h2>
 
         <div class="row g-4 mt-2 stagger-children">
@@ -322,10 +629,10 @@
       </div>
     </section>
 
-    <!-- 09 Results & Learnings -->
+    <!-- 10 Results & Learnings -->
     <section class="case-study-section">
       <div class="container">
-        <span class="case-study-section-label reveal">09 &mdash; Results &amp; Learnings</span>
+        <span class="case-study-section-label reveal">10 &mdash; Results &amp; Learnings</span>
         <h2 class="case-study-section-title reveal">Key Takeaways &amp; Impact</h2>
 
         <div class="row g-4 mt-2">
@@ -391,9 +698,9 @@
           <div class="footer-brand">Ajinkya Kulthe</div>
           <div class="footer-tagline">Senior UI/UX &amp; Product Designer</div>
           <div class="footer-social mt-3">
-            <a href="https://www.linkedin.com/in/ajinkya-kulthe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/ajinkya-kulthe-610194259" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
             <a href="https://www.behance.net/ajinkyakulthe" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="bi bi-behance"></i></a>
-            <a href="mailto:ajinkya.kulthe@email.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            <a href="mailto:ajinkyakulthe1001@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
             <a href="#" class="whatsapp-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
           </div>
         </div>
@@ -421,7 +728,7 @@
       <!-- Copyright -->
       <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
         <span>&copy; <span id="copyright-year"></span> Ajinkya Kulthe. All rights reserved.</span>
-        <span>Designed with <i class="bi bi-heart-fill text-accent"></i> by Ajinkya</span>
+        <span>Designed &amp; Developed by Ajinkya Kulthe</span>
       </div>
     </div>
   </footer>

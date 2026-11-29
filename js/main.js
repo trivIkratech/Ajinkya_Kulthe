@@ -117,14 +117,6 @@
   /* ----- Page Load Animation ----- */
   function initPageLoad() {
     document.body.classList.add('page-loaded');
-
-    // Trigger hero background zoom
-    setTimeout(() => {
-      const heroBgImg = document.querySelector('.hero-bg img');
-      if (heroBgImg) {
-        heroBgImg.style.transform = 'scale(1)';
-      }
-    }, 300);
   }
 
 
