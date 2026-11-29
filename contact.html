@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Ajinkya Kulthe – Senior UI/UX & Product Designer. Let's discuss your next digital product or design project.">
+  <meta name="author" content="Ajinkya Kulthe">
+  <meta name="keywords" content="Contact Ajinkya Kulthe, UI/UX Designer, Product Designer, Hire Designer, Portfolio">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact – Ajinkya Kulthe | Senior UI/UX & Product Designer">
+  <meta property="og:description" content="Let's discuss how thoughtful design can create meaningful digital experiences for your business.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="#">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+
+  <title>Contact – Ajinkya Kulthe | Senior UI/UX & Product Designer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* Keep light-bg navbar styling at scrollY=0 since contact.html has no dark hero */
+    .contact-page .navbar-custom {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 1px 0 var(--color-border);
+      padding: 0.75rem 0;
+    }
+
+    .contact-page .navbar-custom .navbar-brand {
+      color: var(--color-text);
+    }
+
+    .contact-page .navbar-custom .nav-link {
+      color: var(--color-text-secondary);
+    }
+
+    .contact-page .navbar-custom .nav-link:hover,
+    .contact-page .navbar-custom .nav-link.active {
+      color: var(--color-primary);
+    }
+
+    .contact-page .navbar-custom .btn-resume {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .contact-page .navbar-custom .btn-resume:hover {
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    .contact-page .navbar-custom .hamburger-icon span {
+      background: var(--color-text);
+    }
+
+    .contact-page-header {
+      background: var(--color-bg);
+      padding: 9rem 0 4rem;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+
+    .contact-page-header .section-heading {
+      font-size: var(--fs-h1);
+      max-width: 720px;
+    }
+
+    .contact-card {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card .contact-icon {
+      background: var(--color-bg-alt);
+      border: 1px solid var(--color-border-light);
+      transition: all var(--transition-fast);
+    }
+
+    .contact-card a.contact-info-item:hover .contact-icon {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #fff;
+    }
+
+    .contact-card a.contact-info-item:hover .value {
+      color: var(--color-primary);
+    }
+
+    @media (max-width: 767.98px) {
+      .contact-page-header {
+        padding: 7rem 0 3rem;
+      }
+
+      .contact-card {
+        padding: var(--space-md);
+      }
+    }
+  </style>
+</head>
+<body class="contact-page">
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Page Transition Overlay -->
+  <div class="page-transition"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-custom scrolled">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ajinkya Kulthe</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="hamburger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#work">Work</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html#contact">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn-resume resume-download" href="assets/Ajinkya-Kulthe-Resume.pdf" download>
+              <i class="bi bi-download me-1"></i> Download Resume
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="contact-page-header">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-9">
+          <div class="availability-badge hero-animate-label">
+            <span class="dot"></span>
+            Available for Projects
+          </div>
+          <div>
+            <span class="section-label hero-animate-label">Get in Touch</span>
+          </div>
+          <h1 class="section-heading hero-animate-title">Have a Project in Mind?</h1>
+          <p class="section-subtext hero-animate-desc">
+            Let's discuss how thoughtful design can create meaningful digital experiences for your business.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="row align-items-start">
+        <!-- Left: Direct Conversation & Socials -->
+        <div class="col-lg-6 mb-5 mb-lg-0">
+          <span class="section-label reveal">Start a Conversation</span>
+          <h2 class="section-heading reveal">Let's Build Something<br>Meaningful Together</h2>
+          <p class="section-subtext reveal">
+            Whether you need end-to-end product design, a SaaS dashboard redesign, or a UX audit, reach out directly on WhatsApp or connect through any of the channels below.
+          </p>
+
+          <div class="mt-4 reveal">
+            <a href="#" class="btn-whatsapp whatsapp-link" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-whatsapp"></i>
+              <span>Let's Talk on WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links reveal">
+            <a href="https://www.linkedin.com/in/ajinkya-kulthe/" class="btn-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://www.behance.net/ajinkyakulthe" class="btn-icon" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+              <i class="bi bi-behance"></i>
+            </a>
+            <a href="mailto:ajinkya.kulthe@email.com" class="btn-icon" aria-label="Email">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Contact Info -->
+        <div class="col-lg-5 offset-lg-1">
+          <div class="contact-card reveal">
+            <a href="mailto:ajinkya.kulthe@email.com" class="contact-info-item">
+              <div class="contact-icon">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div>
+                <div class="label">Email</div>
+                <div class="value">ajinkya.kulthe@email.com</div>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/ajinkya-kulthe/" class="contact-info-item" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <i class="bi bi-linkedin"></i>
+              </div>
+              <div>
+                <div class="label">LinkedIn</div>
+                <div class="value">linkedin.com/in/ajinkya-kulthe</div>
+              </div>
+            </a>
+
+            <a href="https://www.behance.net/ajinkyakulthe" class="contact-info-item" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <i class="bi bi-behance"></i>
+              </div>
+              <div>
+                <div class="label">Behance</div>
+                <div class="value">behance.net/ajinkyakulthe</div>
+              </div>
+            </a>
+
+            <a href="#" class="contact-info-item whatsapp-link" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+              <div>
+                <div class="label">WhatsApp</div>
+                <div class="value">Available for a quick chat</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== RESUME CTA ========== -->
+  <section class="resume-section section-padding">
+    <div class="container">
+      <div class="resume-content reveal">
+        <span class="section-label" style="color: rgba(255,255,255,0.6);">Resume</span>
+        <h2 class="section-heading">Interested in Working Together?</h2>
+        <p>Explore my professional experience, design expertise, and selected achievements.</p>
+        <a href="assets/Ajinkya-Kulthe-Resume.pdf" class="btn-resume-download resume-download" download>
+          <i class="bi bi-file-earmark-arrow-down"></i>
+          Download My Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row align-items-start">
+        <!-- Brand -->
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <div class="footer-brand">Ajinkya Kulthe</div>
+          <div class="footer-tagline">Senior UI/UX & Product Designer</div>
+          <div class="footer-social mt-3">
+            <a href="https://www.linkedin.com/in/ajinkya-kulthe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.behance.net/ajinkyakulthe" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="bi bi-behance"></i></a>
+            <a href="mailto:ajinkya.kulthe@email.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            <a href="#" class="whatsapp-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h6 style="color: rgba(255,255,255,0.4); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Quick Links</h6>
+          <div class="footer-links" style="flex-direction: column; gap: 0.75rem;">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </div>
+
+        <!-- Resume -->
+        <div class="col-lg-4">
+          <h6 style="color: rgba(255,255,255,0.4); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Resume</h6>
+          <a href="assets/Ajinkya-Kulthe-Resume.pdf" class="btn-resume resume-download" download style="border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.7);">
+            <i class="bi bi-download me-1"></i> Download Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+        <span>&copy; <span id="copyright-year"></span> Ajinkya Kulthe. All rights reserved.</span>
+        <span>Designed with <i class="bi bi-heart-fill text-accent"></i> by Ajinkya</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Floating WhatsApp Button -->
+  <a href="#" class="whatsapp-float whatsapp-link" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+
+  <!-- Custom Cursor (created by JS) -->
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Project Data -->
+  <script src="js/projects.js"></script>
+
+  <!-- Animations -->
+  <script src="js/animations.js"></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

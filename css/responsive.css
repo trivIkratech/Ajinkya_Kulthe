@@ -1,0 +1,336 @@
+/* ============================================================
+   Responsive Styles – Ajinkya Kulthe Portfolio
+   ============================================================ */
+
+/* ----- Large Desktop (1440px+) ----- */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .hero-title {
+    max-width: 900px;
+  }
+}
+
+/* ----- Standard Laptop (1024–1366px) ----- */
+@media (max-width: 1366px) {
+  :root {
+    --space-section: 6rem;
+  }
+
+  .project-card-horizontal {
+    gap: var(--space-md);
+  }
+}
+
+/* ----- Tablet (768–1023px) ----- */
+@media (max-width: 1023px) {
+  :root {
+    --space-section: 5rem;
+    --space-3xl: 5rem;
+  }
+
+  .hero-content {
+    padding: 7rem 0 3rem;
+  }
+
+  .hero-description {
+    max-width: 480px;
+  }
+
+  .about-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+  }
+
+  .about-content {
+    padding-left: var(--space-md);
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+
+  .case-study-meta {
+    gap: var(--space-md);
+  }
+}
+
+/* ----- Mobile Large (576–767px) ----- */
+@media (max-width: 767.98px) {
+  :root {
+    --space-section: 4rem;
+    --space-3xl: 3.5rem;
+    --space-2xl: 3rem;
+    --space-xl: 2.5rem;
+  }
+
+  body {
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  .hero-section {
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .hero-content {
+    padding: 6rem 0 5rem;
+  }
+
+  .hero-title {
+    max-width: 100%;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    font-size: 1rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-cta-group .btn-primary-custom,
+  .hero-cta-group .btn-secondary-custom {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  .hero-experience {
+    padding: 0.5rem 1rem;
+    font-size: var(--fs-xs);
+  }
+
+  .hero-experience .number {
+    font-size: 1.25rem;
+  }
+
+  /* About */
+  .about-content {
+    padding-left: 0;
+    margin-top: var(--space-lg);
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .highlight-item {
+    padding: 1rem;
+  }
+
+  .highlight-number {
+    font-size: 1.35rem;
+  }
+
+  /* Skills */
+  .skill-tags {
+    gap: 0.5rem;
+  }
+
+  .skill-tag {
+    padding: 0.4rem 0.9rem;
+    font-size: var(--fs-xs);
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+
+  .tool-item {
+    padding: 1rem 0.5rem;
+  }
+
+  /* Portfolio */
+  .project-card {
+    margin-bottom: var(--space-lg);
+  }
+
+  .project-card-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .project-card-featured .project-card-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .project-card-content {
+    padding: 1rem 0;
+  }
+
+  /* Section headings */
+  .section-heading {
+    margin-bottom: var(--space-sm);
+  }
+
+  .section-subtext {
+    font-size: var(--fs-body);
+  }
+
+  /* Buttons */
+  .btn-primary-custom,
+  .btn-secondary-custom,
+  .btn-outline-custom,
+  .btn-whatsapp,
+  .btn-resume-download {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  /* Contact */
+  .contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  /* Case Study */
+  .case-study-hero {
+    padding: 7rem 0 3rem;
+  }
+
+  .case-study-title {
+    max-width: 100%;
+  }
+
+  .case-study-overview {
+    max-width: 100%;
+  }
+
+  .case-study-meta {
+    gap: var(--space-sm);
+  }
+
+  .case-study-meta-item {
+    min-width: calc(50% - var(--space-sm));
+  }
+
+  .case-study-section {
+    padding: var(--space-xl) 0;
+  }
+
+  .case-study-text {
+    font-size: var(--fs-body);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  /* WhatsApp float */
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+    bottom: 1rem;
+    right: 1rem;
+  }
+}
+
+/* ----- Mobile Small (320–575px) ----- */
+@media (max-width: 575.98px) {
+  :root {
+    --space-section: 3.5rem;
+  }
+
+  .hero-label {
+    font-size: 0.65rem;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .case-study-image-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+
+  .project-card-horizontal .project-card-content {
+    padding: var(--space-sm);
+  }
+}
+
+/* ----- Very Small Screens (320px) ----- */
+@media (max-width: 359px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-cta-group .btn-primary-custom,
+  .hero-cta-group .btn-secondary-custom {
+    font-size: 0.85rem;
+    padding: 0.7rem 1.25rem;
+  }
+}
+
+/* ----- Landscape Mobile ----- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-section {
+    min-height: auto;
+    padding: 5rem 0 3rem;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+}
+
+/* ----- High DPI / Retina adjustments ----- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .hero-bg img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* ----- Print ----- */
+@media print {
+  .navbar-custom,
+  .scroll-progress,
+  .whatsapp-float,
+  .hero-scroll-indicator,
+  .page-transition {
+    display: none !important;
+  }
+
+  .hero-section {
+    min-height: auto;
+    background: var(--color-primary) !important;
+    color: #fff;
+    padding: 2rem 0;
+  }
+
+  .section-padding {
+    padding: 2rem 0;
+  }
+
+  body {
+    font-size: 12pt;
+  }
+}
