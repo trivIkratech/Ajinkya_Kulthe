@@ -30,10 +30,12 @@
 
     let lastScroll = 0;
 
+    const isAlwaysScrolled = document.body.classList.contains('contact-page');
+
     function handleNavScroll() {
       const currentScroll = window.scrollY;
 
-      if (currentScroll > 60) {
+      if (isAlwaysScrolled || currentScroll > 60) {
         navbar.classList.add('scrolled');
       } else {
         navbar.classList.remove('scrolled');
@@ -83,9 +85,11 @@
 
     navLinks.forEach(link => {
       link.classList.remove('active');
+      link.removeAttribute('aria-current');
       const href = link.getAttribute('href');
       if (href === '#' + currentSection) {
         link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
       }
     });
   }
